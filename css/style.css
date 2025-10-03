@@ -1,0 +1,121 @@
+body {
+    height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: #330628;
+    margin: 0; 
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.container {
+  background-color: #fdeef5; 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    width: 350px; 
+    text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #46275f;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="date"] {
+  padding: 10px;
+  border: 1px solid #cfd8e3;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px;
+  background-color: #c21c69;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ce3f97;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: -5px;
+  text-align: left;
+}
+
+.filter-container {
+  margin-top: 15px;
+  text-align: left;
+}
+
+#filter {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #cfd8e3;
+}
+
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#todo-list li {
+  background: #eef1fb;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#todo-list li div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#todo-list li span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+#todo-list li button {
+  background: #ff6b6b;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+#todo-list li button:hover {
+  background: #e63946;
+}
+
+#empty-message {
+  color: #6b7aa1;
+  font-style: italic;
+  margin-top: 15px;
+  display: block;
+  transition: opacity 0.3s ease;
+}
